@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi all, I'm ElsaRowe43673
 
-<!--
-**ElsaRowe43673/ElsaRowe43673** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Network engineer who big on cycling
 
-Here are some ideas to get you started:
+> Good evening — Computer science student · C# · Dutch native, Portuguese speaker · fantasy books
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### These days
+
+- 🔨 Building a small CLI tool
+- 🧪 Exploring performance
+
+### Beyond code
+
+- Enjoys electronics and football
+- Usually outside when the weather cooperates
+
+### Who am I
+
+- 💬 Ask me about APIs
+- 🎯 Interested in Python and CLI design
+
+_Feel free to reach out if something here resonates._
